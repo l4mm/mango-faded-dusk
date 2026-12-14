@@ -1,5 +1,7 @@
 # mango-faded-dusk
 
+![preview](assets/preview.png)
+
 My MangoWM setup on Arch, using the Faded Dusk palette across mango, waybar,
 foot and rofi.
 
@@ -15,6 +17,12 @@ Personal configs. Take what you want.
 - `walls/faded-dusk.png`: current wallpaper
 - `.local/share/fonts/gallant12x22.ttf`: font
 - `install.sh`: installer
+
+## Screenshots
+
+| fastfetch | editing |
+| --- | --- |
+| ![fastfetch](assets/preview-fastfetch.png) | ![editing](assets/preview-editing.png) |
 
 ## Install
 
