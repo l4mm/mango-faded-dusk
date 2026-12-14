@@ -1,0 +1,83 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "height": 26,
+  "spacing": 0,
+  "exclusive": true,
+
+  "modules-left": [
+    "clock",
+    "custom/slash-clock",
+    "custom/memory",
+    "custom/slash-volume",
+    "pulseaudio",
+    "custom/slash-brightness",
+    "backlight",
+    "custom/slash-battery",
+    "battery",
+    "custom/slash-tray",
+    "custom/user"
+  ],
+
+  "modules-right": [
+    "mango/workspaces",
+    "custom/slash-one",
+    "tray",
+    "custom/slash-two",
+    "custom/session-distro"
+  ],
+
+  "clock": { "interval": 1, "format": "{:%Y.%m.%d : %H:%M:%S}" },
+  "custom/slash-clock": { "format": "/", "exec": "printf /", "interval": "once" },
+  "tray": { "icon-size": 16, "spacing": 6, "show-passive-items": true },
+  "custom/slash-tray": { "format": "/", "exec": "printf /", "interval": "once" },
+  "custom/user": {
+    "exec": "printf '%s' \"${USER:-$(id -un)}\"",
+    "interval": 3600,
+    "format": "{}"
+  },
+
+  "mango/workspaces": {
+    "format": "{value}",
+    "hide-empty": false,
+    "on-click": "activate",
+    "on-click-right": "toggle",
+    "overview-label": "OVERVIEW"
+  },
+  "custom/slash-one": { "format": "/", "exec": "printf /", "interval": "once" },
+  "custom/memory": {
+    "exec": "$HOME/.config/waybar/scripts/memory.sh",
+    "interval": 5,
+    "format": "{}",
+    "tooltip": false
+  },
+  "custom/slash-volume": { "format": "/", "exec": "printf /", "interval": "once" },
+  "pulseaudio": {
+    "format": "vol {volume}%",
+    "format-muted": "vol muted"
+  },
+  "custom/slash-brightness": { "format": "/", "exec": "printf /", "interval": "once" },
+  "backlight": {
+    "format": "brt {percent}%",
+    "interval": 2
+  },
+  "custom/slash-battery": { "format": "/", "exec": "printf /", "interval": "once" },
+  "battery": {
+    "interval": 30,
+    "states": {
+      "warning": 20,
+      "critical": 10
+    },
+    "format": "-{capacity}%",
+    "format-charging": "+{capacity}%",
+    "format-plugged": "+{capacity}%",
+    "tooltip-format": "{capacity}% ({timeTo})"
+  },
+  "custom/slash-two": { "format": "/", "exec": "printf /", "interval": "once" },
+  "custom/session-distro": {
+    "exec": "$HOME/.config/waybar/scripts/session-distro.sh",
+    "interval": 60,
+    "format": "{}",
+    "tooltip": false
+  }
+}

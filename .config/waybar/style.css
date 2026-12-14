@@ -1,0 +1,195 @@
+/*
+ * Faded Dusk - Waybar (MangoWM version)
+ * Same rice as the mouffette setup, with mango/workspaces instead of dwl/tags.
+ */
+
+/* Global */
+* {
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    font-family: "gallant12x22", monospace;
+    font-size: 14px;
+    font-weight: normal;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background: transparent;
+    color: #EAD7B0;
+}
+
+/* Main modules */
+#clock,
+#tray,
+#custom-user,
+#custom-slash-clock,
+#custom-slash-tray,
+#workspaces,
+#custom-slash-one,
+#custom-memory,
+#custom-slash-volume,
+#pulseaudio,
+#custom-slash-brightness,
+#backlight,
+#custom-slash-battery,
+#custom-slash-two,
+#battery,
+#custom-session-distro {
+    background: #15100F;
+    color: #EAD7B0;
+    padding: 0 3px;
+    margin: 0;
+}
+
+/* Clock */
+#clock {
+    padding-left: 12px;
+    color: #C4A77D;
+}
+
+/* System tray */
+#tray {
+    background: #15100F;
+    padding: 0 5px;
+    margin: 0;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+/* Tray menu */
+#tray menu {
+    background: #2B2223;
+    color: #EAD7B0;
+    border: 1px solid #4A3B3C;
+    border-radius: 0;
+}
+
+#tray menu menuitem {
+    background: transparent;
+    color: #EAD7B0;
+    padding: 4px 10px;
+}
+
+#tray menu menuitem:hover {
+    background: #4A3B3C;
+    color: #C4A77D;
+}
+
+#tray menu separator {
+    background: #8C7062;
+    min-height: 1px;
+    margin: 3px 5px;
+}
+
+/* User */
+#custom-user {
+    padding-right: 12px;
+}
+
+/* Tags / workspaces */
+#workspaces {
+    padding-left: 8px;
+    padding-right: 2px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: #A98A83;
+    padding: 0 5px;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* Workspace on this output */
+#workspaces button.current_output {
+    color: #EAD7B0;
+}
+
+/* Empty workspace */
+#workspaces button.empty {
+    color: #8C7062;
+}
+
+/* Focused workspace */
+#workspaces button.active,
+#workspaces button.overview {
+    background: #4A3B3C;
+    color: #C4A77D;
+}
+
+/* Urgent workspace */
+#workspaces button.urgent {
+    color: #15100F;
+    background: #C98B7A;
+}
+
+/* Hover */
+#workspaces button:hover {
+    background: #2B2223;
+    color: #C4A77D;
+}
+
+/* Slash separators */
+#custom-slash-clock,
+#custom-slash-tray,
+#custom-slash-one,
+#custom-slash-two,
+#custom-slash-volume,
+#custom-slash-brightness,
+#custom-slash-battery {
+    background: #15100F;
+    color: #8C7062;
+    padding: 0 7px;
+    margin: 0;
+}
+
+/* Memory */
+#custom-memory {
+    padding: 0 3px;
+}
+
+/* Volume */
+#pulseaudio {
+    padding: 0 3px;
+}
+
+#pulseaudio.muted {
+    color: #8C7062;
+}
+
+/* Brightness */
+#backlight {
+    padding: 0 3px;
+}
+
+/* Battery */
+#battery {
+    padding: 0 3px;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #C4A77D;
+}
+
+#battery.warning:not(.charging) {
+    color: #C98B7A;
+}
+
+#battery.critical:not(.charging) {
+    background: #C98B7A;
+    color: #15100F;
+}
+
+/* Session / distro */
+#custom-session-distro {
+    padding-right: 12px;
+}
