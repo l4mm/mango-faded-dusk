@@ -1,0 +1,101 @@
+/*
+ * Faded Dusk - rofi theme
+ * Matches the foot / waybar / mango palette.
+ */
+
+* {
+    bg:       #15100F;
+    surface:  #2B2223;
+    border:   #4A3B3C;
+    rose:     #A98A83;
+    clay:     #8C7062;
+    tan:      #C4A77D;
+    text:     #EAD7B0;
+
+    background-color: transparent;
+    text-color:       @text;
+    font:             "gallant12x22 12";
+}
+
+window {
+    background-color: @bg;
+    border:           1px;
+    border-color:     @border;
+    border-radius:    0px;
+    width:            22%;
+    padding:          0px;
+}
+
+mainbox {
+    background-color: transparent;
+    children:         [ inputbar, listview ];
+    padding:          6px;
+    spacing:          6px;
+}
+
+inputbar {
+    background-color: @surface;
+    border:           1px;
+    border-color:     @border;
+    padding:          5px 8px;
+    spacing:          8px;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color:       @tan;
+}
+
+entry {
+    text-color:       @text;
+    placeholder:      "Search";
+    placeholder-color: @clay;
+}
+
+listview {
+    lines:            10;
+    columns:          1;
+    spacing:          2px;
+    scrollbar:        false;
+    background-color: transparent;
+}
+
+element {
+    padding:          3px 8px;
+    text-color:       @rose;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color:       @rose;
+}
+
+element selected.normal {
+    background-color: @border;
+    text-color:       @tan;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color:       @rose;
+}
+
+element normal.urgent,
+element alternate.urgent,
+element selected.urgent {
+    background-color: @surface;
+    text-color:       #C98B7A;
+}
+
+element normal.active,
+element alternate.active,
+element selected.active {
+    background-color: @surface;
+    text-color:       @tan;
+}
